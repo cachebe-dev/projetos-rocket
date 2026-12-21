@@ -13,7 +13,6 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 menu a {
   text-decoration: none;
@@ -89,6 +88,43 @@ ul li {
   list-style-type: none;
   gap: 10px;
 }
+main {
+  margin: 24px 32px;
+}
+.container-imagens {
+  
+  display: flex;
+  flex-flow: row wrap;
+  gap: 30px;
+  width: 1240px;
+  justify-content: space-around;
+  
+}
+
+main img {
+  width: 286px;
+}
+
+#rodape {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  padding: 24px 32px;
+}
+
+#direitos {
+  display: flex;
+  gap: 16px;
+  justify-content: space-around;
+}
+#reservado a, #direitos a {
+  text-decoration: none;
+  color: var(--texto-secundario);
+} 
+
+#reservado a:hover, #direitos a:hover {
+  color: var(--cor-principal);
+} 
 
 
 
