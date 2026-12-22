@@ -35,13 +35,33 @@ menu a:hover {
   align-items: center;
   gap: 16px;
 }
-
+#perfil-menu {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-repeat: no-repeat;
+  background-size: 115%;
+  background-image: url(../assets/foto-perfil.jfif);
+  background-position: top;
+  background-position-x: 10%;
+}
 .container-perfil {
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-between;
   align-items: center;
   padding: 32px;
+}
+
+#foto-perfil {
+  border-radius: 50%;
+  background-repeat: no-repeat;
+  background-size: 115%;
+  background-image: url(../assets/foto-perfil.jfif);
+  background-position: top;
+  background-position-x: 10%;
+  width: 200px;
+  height: 200px;
 }
 
 .perfil {
@@ -53,7 +73,6 @@ menu a:hover {
 .perfil img {
   width: 176px;
   height: 176px;
-  padding-right: 32px;
 }
 
 .descricao {
@@ -91,7 +110,7 @@ ul li {
 main {
   margin: 24px 32px;
 }
-.container-imagens {
+#container-imagens {
   
   display: flex;
   flex-flow: row wrap;
@@ -125,8 +144,3 @@ main img {
 #reservado a:hover, #direitos a:hover {
   color: var(--cor-principal);
 } 
-
-
-
-
-
